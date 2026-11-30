@@ -129,3 +129,6 @@ pre-push:
     # the ranges rules/secrets.md describes would add nothing.
     - name: gitleaks
       run: gitleaks git --redact --no-banner
+
+    - name: vale-pins-test
+      run: ./scripts/test-check-vale-pins.sh && shellcheck scripts/check-vale-pins.sh scripts/test-check-vale-pins.sh
