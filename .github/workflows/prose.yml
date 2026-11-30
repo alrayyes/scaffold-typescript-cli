@@ -12,6 +12,8 @@ on:
       - scripts/lint-prose.sh
       - scripts/check-vale-pins.sh
       - scripts/test-check-vale-pins.sh
+      - scripts/sync-vale-styles.sh
+      - scripts/test-sync-vale-styles.sh
       - .ltex.json
       - styles/**
       - scripts/lint-mechanics.sh
@@ -24,6 +26,8 @@ on:
       - scripts/lint-prose.sh
       - scripts/check-vale-pins.sh
       - scripts/test-check-vale-pins.sh
+      - scripts/sync-vale-styles.sh
+      - scripts/test-sync-vale-styles.sh
       - .ltex.json
       - styles/**
       - scripts/lint-mechanics.sh
@@ -62,6 +66,9 @@ jobs:
 
       - name: Check the Vale packages are pinned
         run: ./scripts/test-check-vale-pins.sh && shellcheck scripts/check-vale-pins.sh scripts/test-check-vale-pins.sh
+
+      - name: Check the Vale styles follow the pins
+        run: ./scripts/test-sync-vale-styles.sh && shellcheck scripts/sync-vale-styles.sh scripts/test-sync-vale-styles.sh
       - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
         with:
           go-version: "1.27"
