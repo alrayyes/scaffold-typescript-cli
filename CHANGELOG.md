@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.13](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.12...scaffold-typescript-cli-v0.2.13) (2026-11-30)
+
+
+### Bug Fixes
+
+* **prose:** refetch Vale styles when a pin changes ([#93](https://github.com/alrayyes/scaffold-typescript-cli/issues/93)) ([800f6dc](https://github.com/alrayyes/scaffold-typescript-cli/commit/800f6dc9dbf5810adf1b5ecacf2f8377e6b3a798))
+
 ## [0.2.12](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.11...scaffold-typescript-cli-v0.2.12) (2026-11-30)
 
 
