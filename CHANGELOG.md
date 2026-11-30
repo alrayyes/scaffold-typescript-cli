@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.12](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.11...scaffold-typescript-cli-v0.2.12) (2026-11-30)
+
+
+### Bug Fixes
+
+* **ci:** pin the Vale style packages ([#90](https://github.com/alrayyes/scaffold-typescript-cli/issues/90)) ([8143457](https://github.com/alrayyes/scaffold-typescript-cli/commit/8143457be4e3406f970d17daeef642fba093a051))
+
 ## [0.2.11](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.10...scaffold-typescript-cli-v0.2.11) (2026-11-23)
 
 
