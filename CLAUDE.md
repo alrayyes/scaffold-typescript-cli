@@ -7,8 +7,7 @@ to this repo.
 
 ## What this is
 
-The GitHub-native sibling of the Forgejo template at
-`git.higherlearning.eu/alrayyes/scaffold-typescript-cli` (its issue #13).
+The GitHub-native version of this template.
 Same chassis, prose tooling, docs and TypeScript/bun CLI as that template,
 with the CI/release/dependency-bot layer swapped for GitHub-native tooling:
 `.github/workflows/` instead of `.forgejo/workflows/`, release-please
