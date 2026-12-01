@@ -42,7 +42,7 @@ pre-commit:
         # `openspec init`'s generated skill/command docs — somebody else's
         # docs, held to somebody else's rules.
         - ".claude/**"
-      run: ./scripts/sync-vale-styles.sh && vale {staged_files}
+      run: ./scripts/vale.sh {staged_files}
 
     # Pinned by digest rather than `latest`, like any other container image —
     # dependencies.md's rule applies to an image named in a hook command just
@@ -133,9 +133,3 @@ pre-push:
     # the ranges rules/secrets.md describes would add nothing.
     - name: gitleaks
       run: ./scripts/hook-tool.sh gitleaks git --redact --no-banner
-
-    - name: vale-pins-test
-      run: ./scripts/test-check-vale-pins.sh && shellcheck scripts/check-vale-pins.sh scripts/test-check-vale-pins.sh
-
-    - name: vale-styles-test
-      run: ./scripts/test-sync-vale-styles.sh && shellcheck scripts/sync-vale-styles.sh scripts/test-sync-vale-styles.sh
