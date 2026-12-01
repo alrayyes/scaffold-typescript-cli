@@ -15,12 +15,12 @@ for whoever stamps a project out of it.
   go install github.com/errata-ai/vale/v3/cmd/vale@latest
   ```
 
-  `ltex-cli-plus` needs nothing installed: the hook fetches and caches it
-  on first use.
+  `ltex-cli-plus` needs nothing installed: the hook runs its pinned image with
+  docker.
 
-- **[gitleaks](https://github.com/gitleaks/gitleaks)** on your `PATH`, for
-  the secret scan the pre-commit and pre-push hooks run. CI runs the same
-  version from a pinned image.
+- **[gitleaks](https://github.com/gitleaks/gitleaks)** needs nothing installed:
+  the pre-commit and pre-push hooks scan for secrets with its pinned image, the
+  one CI runs, under docker. A hit is a leaked credential: rotate it first.
 
 One command installs the linter, the git hooks, and their dependencies:
 
