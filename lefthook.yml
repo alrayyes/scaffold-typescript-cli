@@ -126,7 +126,7 @@ pre-push:
       run: ./scripts/lint-mechanics.sh {push_files}
 
     - name: test-secret-scan
-      run: ./scripts/test-secret-scan.sh && ./scripts/hook-tool.sh shellcheck scripts/test-secret-scan.sh
+      run: ./scripts/test-secret-scan.sh && ./scripts/hook-tool.sh shellcheck scripts/test-secret-scan.sh scripts/fail-on-git-error.sh
 
     # The mechanics hook's own cases, and shellcheck over them.
     - name: test-lint-mechanics
@@ -140,4 +140,4 @@ pre-push:
     # The whole history: this repo is small, so a full scan costs seconds and
     # the ranges rules/secrets.md describes would add nothing.
     - name: gitleaks
-      run: ./scripts/hook-tool.sh gitleaks git --redact --no-banner
+      run: ./scripts/hook-tool.sh gitleaks git --redact --no-banner --log-opts="HEAD --branches --tags --diff-merges=remerge"
