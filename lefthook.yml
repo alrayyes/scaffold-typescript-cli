@@ -125,6 +125,9 @@ pre-push:
         - ".github/ltex/Dockerfile"
       run: ./scripts/lint-mechanics.sh {push_files}
 
+    - name: test-secret-scan
+      run: ./scripts/test-secret-scan.sh && ./scripts/hook-tool.sh shellcheck scripts/test-secret-scan.sh
+
     # The mechanics hook's own cases, and shellcheck over them.
     - name: test-lint-mechanics
       run: ./scripts/test-lint-mechanics.sh && ./scripts/hook-tool.sh shellcheck scripts/test-lint-mechanics.sh

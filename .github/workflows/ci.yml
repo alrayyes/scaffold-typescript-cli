@@ -33,6 +33,8 @@ jobs:
         run: bun run lint
       - name: sort-package-json --check
         run: bun run sort-package-json:check
+      - name: the secret scan reads a pull request's commits
+        run: ./scripts/test-secret-scan.sh && shellcheck scripts/test-secret-scan.sh
 
   test:
     runs-on: ubuntu-24.04
