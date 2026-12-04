@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.14](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.13...scaffold-typescript-cli-v0.2.14) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** keep tool image pins outside .github/ ([#118](https://github.com/alrayyes/scaffold-typescript-cli/issues/118)) ([c0cd1de](https://github.com/alrayyes/scaffold-typescript-cli/commit/c0cd1deb2236267722ebbedfa5e3b1bcf0756623))
+
 ## [0.2.13](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.12...scaffold-typescript-cli-v0.2.13) (2026-11-30)
 
 
