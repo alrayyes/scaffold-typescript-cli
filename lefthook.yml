@@ -122,7 +122,7 @@ pre-push:
         - "*.md"
         - ".ltex.json"
         - "scripts/lint-mechanics.sh"
-        - ".github/ltex/Dockerfile"
+        - "docker/ltex/Dockerfile"
       run: ./scripts/lint-mechanics.sh {push_files}
 
     - name: test-secret-scan

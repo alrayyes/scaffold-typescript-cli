@@ -11,14 +11,14 @@ on:
       - .vale.ini
       - scripts/lint-prose.sh
       - scripts/vale.sh
-      - .github/vale/**
+      - docker/vale/**
       - .ltex.json
       - styles/**
       - scripts/lint-mechanics.sh
       - scripts/test-lint-mechanics.sh
       - .github/workflows/prose.yml
-      - .github/ltex/**
-      - .github/shellcheck/**
+      - docker/ltex/**
+      - docker/shellcheck/**
       - scripts/hook-tool.sh
       - scripts/test-hook-tool.sh
       - scripts/fail-on-git-error.sh
@@ -28,14 +28,14 @@ on:
       - .vale.ini
       - scripts/lint-prose.sh
       - scripts/vale.sh
-      - .github/vale/**
+      - docker/vale/**
       - .ltex.json
       - styles/**
       - scripts/lint-mechanics.sh
       - scripts/test-lint-mechanics.sh
       - .github/workflows/prose.yml
-      - .github/ltex/**
-      - .github/shellcheck/**
+      - docker/ltex/**
+      - docker/shellcheck/**
       - scripts/hook-tool.sh
       - scripts/test-hook-tool.sh
       - scripts/fail-on-git-error.sh
