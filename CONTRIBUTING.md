@@ -44,7 +44,7 @@ bun test --coverage         # bun writes the table to stderr, not stdout
 bun run lint                # biome check ., the check-only form
 bun run format               # biome check --write ., the fixer
 
-bun run format:check        # prettier --check, add --write to fix
+bun run format:check        # biome format, add --write to fix
 bun run lint:md
 bun run lint:prose          # vale
 bun run lint:mechanics      # ltex-cli-plus, every document

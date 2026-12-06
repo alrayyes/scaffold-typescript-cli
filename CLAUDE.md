@@ -39,8 +39,8 @@ Full list and what each one does: [CONTRIBUTING.md](CONTRIBUTING.md).
   `ts-node`/`tsx` — `bun run index.ts` runs it as it is. `index.test.ts`
   uses `bun:test` next to it. Don't reach for a `src/` tree or a bundler
   until a second concern justifies one.
-- **Biome, not ESLint/Prettier, for JS/TS/JSON.** One tool, one
-  `biome.json`, one pass. Prettier stays scoped to Markdown and YAML, the
+- **Biome, not ESLint/Biome, for JS/TS/JSON.** One tool, one
+  `biome.json`, one pass. Biome stays scoped to Markdown and YAML, the
   two formats Biome doesn't cover.
 - **`LICENSE` is deliberately unpicked.** Don't default it to GPL-3.0 or
   anything else; that's a decision the project stamped from this template

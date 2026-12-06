@@ -32,7 +32,7 @@ updates:
       # ships in what this CLI runs, so it's a change to what ships
       # whether or not it's security-relevant, and fix: cuts the patch
       # release the same way any other fix does. A `devDependencies` bump
-      # (biome, commitlint, lefthook, markdownlint-cli2, prettier,
+      # (biome, commitlint, lefthook, markdownlint-cli2, biome,
       # sort-package-json) never ships, so it stays chore: and releases
       # nothing. github-actions below stays ci: — it changes the
       # pipeline, not the artefact.
