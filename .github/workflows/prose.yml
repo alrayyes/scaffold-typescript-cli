@@ -1,4 +1,4 @@
-# The two tiers markdownlint doesn't cover. Layout is Prettier and structure
+# The two tiers markdownlint doesn't cover. Layout is Biome and structure
 # is markdownlint, both in ci.yml. Mechanics and style are separate jobs on
 # purpose — a grammar mistake and a style opinion are answered differently.
 name: prose

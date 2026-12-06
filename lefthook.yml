@@ -9,16 +9,8 @@
 pre-commit:
   jobs:
     - name: biome
-      glob: "*.{js,mjs,cjs,jsx,ts,mts,cts,tsx,json,jsonc}"
+      glob: "*.{js,mjs,cjs,jsx,ts,mts,cts,tsx,json,jsonc,md,yml,yaml}"
       run: bunx biome check --write --no-errors-on-unmatched {staged_files}
-      stage_fixed: true
-
-    # Prettier decides the layout, markdownlint then judges what Prettier
-    # produced. The other order has markdownlint fixing something Prettier is
-    # about to overwrite.
-    - name: prettier
-      glob: "*.{md,yml,yaml}"
-      run: bunx prettier --write {staged_files}
       stage_fixed: true
 
     - name: markdownlint
@@ -84,12 +76,6 @@ pre-push:
 
     - name: biome
       run: bun run lint
-
-    # These are `package.json` scripts rather than the commands spelled out,
-    # because CI runs the same ones and a literal copied into two files drifts
-    # the first time somebody edits one of them.
-    - name: prettier
-      run: bun run format:check
 
     - name: markdownlint
       run: bun run lint:md
