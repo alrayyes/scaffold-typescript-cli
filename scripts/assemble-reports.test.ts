@@ -33,7 +33,7 @@ describe("assembleReports", () => {
   });
 
   const writeInputs = () => {
-    write("junit/unit.xml", "<testsuites/>");
+    write("junit/unit.xml", '<testsuites><testcase name="works"/></testsuites>');
     write("coverage/lcov.info", "TN:");
     write("coverage/coverage.xml", "<coverage/>");
     write("coverage/html/index.html", "<html/>");
@@ -53,6 +53,7 @@ describe("assembleReports", () => {
       expect(existsSync(join(out, path))).toBe(true);
     }
     expect(readFileSync(join(out, "index.html"), "utf8")).toContain("my-repo reports");
+    expect(readFileSync(join(out, "tests/index.html"), "utf8")).toContain("1 passed");
   });
 
   test("refuses to run when an input is missing", async () => {

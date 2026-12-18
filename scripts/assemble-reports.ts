@@ -6,6 +6,7 @@
 // It refuses to run when a required file is missing: a half-populated
 // reports directory would deploy, replace the last good one, and 404 the
 // links the catalogue points at.
+import { execFileSync } from "node:child_process";
 import { access, cp, mkdir, writeFile } from "node:fs/promises";
 import { join } from "node:path";
 
@@ -78,10 +79,7 @@ export async function assembleReports({
 
   await mkdir(join(out, "tests"), { recursive: true });
   await cp(join(root, "junit/unit.xml"), join(out, "tests/unit.xml"));
-  await writeFile(
-    join(out, "tests/index.html"),
-    renderIndex("Test results", [{ label: "Unit tests (JUnit XML)", href: "unit.xml" }]),
-  );
+  execFileSync("python3", [join(import.meta.dirname, "tests-index.py"), join(out, "tests")]);
 
   await cp(join(root, "coverage/html"), join(out, "coverage"), { recursive: true });
   await cp(join(root, "coverage/lcov.info"), join(out, "coverage/lcov.info"));
