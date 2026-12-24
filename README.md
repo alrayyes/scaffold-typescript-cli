@@ -8,8 +8,9 @@
 A GitHub template for a TypeScript/bun command-line tool. Run `gh repo
 create my-real-project --template alrayyes/scaffold-typescript-cli` and you
 get a project with the conventions already wired in — pinned tooling, Biome
-linting, prose linting, secret scanning, and release automation — rather
-than a blank directory and a checklist to work through by hand.
+linting, dead-code checks, prose linting, secret scanning, and release
+automation — rather than a blank directory and a checklist to work through by
+hand.
 
 It isn't a tool on its own. The one thing it does, greet a name back,
 exists so the whole chain — the script, its tests, hooks, CI — has
