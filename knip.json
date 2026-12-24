@@ -1,5 +1,5 @@
 {
   "$schema": "./node_modules/knip/schema.json",
   "entry": ["scripts/assemble-reports.ts!"],
-  "project": ["**/*.ts!", "!**/*.test.ts!"]
+  "project": ["**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}!", "!**/*.test.ts!"]
 }
