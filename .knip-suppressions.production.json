@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "suppressions": {
+    "config.ts": {
+      "exports": {
+        "API_TOKEN_COMMAND_ENV_VAR": {},
+        "API_TOKEN_ENV_VAR": {},
+        "resolveSecret": {}
+      }
+    }
+  }
+}

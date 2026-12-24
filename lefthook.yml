@@ -83,6 +83,11 @@ pre-push:
     - name: sort-package-json
       run: bun run sort-package-json:check
 
+    # Unused files, exports and dependencies. `knip --production` is report-only,
+    # so it runs in CI and not here.
+    - name: knip
+      run: bun run knip
+
     # Every other linter here runs at commit, at push and in CI. Vale ran at
     # commit and then nothing until CI, because its invocation lived in the
     # workflow as a block of bash with nothing a hook could reuse. It is a
