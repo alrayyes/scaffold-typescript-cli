@@ -10,11 +10,13 @@
 # a floating range drifts silently and there's nothing to raise a pull
 # request about.
 #
-# Two pins Dependabot can't see, and which are updated by hand: the base
-# image in the Dockerfile (oven/bun) and the hadolint image digest in
-# lefthook.yml/ci.yml. Both are digest-pinned and neither lives anywhere
-# Dependabot's ecosystems look. The gitleaks image is tracked through the stub
-# Dockerfile in docker/gitleaks/, which gitleaks.yml builds.
+# Pins Dependabot doesn't keep in step, updated by hand:
+# - package.json's `packageManager`. Dependabot bumps the oven/bun base image in
+#   the Dockerfile and leaves this behind, so the image-pins check fails until
+#   both name the same release.
+# - the hadolint image digest in lefthook.yml/ci.yml, which no ecosystem reads.
+# The gitleaks image is tracked through the stub Dockerfile in
+# docker/gitleaks/, which gitleaks.yml builds.
 version: 2
 
 updates:
