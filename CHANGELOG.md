@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.15](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.14...scaffold-typescript-cli-v0.2.15) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump oven/bun ([#142](https://github.com/alrayyes/scaffold-typescript-cli/issues/142)) ([982e0ad](https://github.com/alrayyes/scaffold-typescript-cli/commit/982e0adeace384376ec6b5fd3ada254b27280783))
+
 ## [0.2.14](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.13...scaffold-typescript-cli-v0.2.14) (2026-12-04)
 
 
