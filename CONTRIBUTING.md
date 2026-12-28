@@ -89,6 +89,17 @@ The findings that were there when the check arrived are listed in
 `.knip-suppressions.production.json`. Don't add to it. In `knip.json`, a
 trailing `!` marks what counts as production.
 
+## Dependency overrides
+
+`overrides` in `package.json` forces patched versions of transitive packages
+that `bun audit` flagged. `katex` is the odd one: `micromark-extension-math`
+asks for `^0.16.0`, and the advisory is only fixed from 0.18.2, so no version
+satisfies both. It works because markdownlint only uses the parser.
+
+Drop an override once every dependent's range allows a patched version. Run
+`bun why <package>` to see them, remove the override, then run `bun install`
+and `bun audit`.
+
 ## Commit messages
 
 [Conventional Commits](https://www.conventionalcommits.org/):
