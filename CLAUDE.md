@@ -30,7 +30,8 @@ Full list and what each one does: [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Gotchas
 
 - **Branch protection is on** (`required_pull_request_reviews` with 0
-  required approvals, `enforce_admins: false`, no required status checks) —
+  required approvals, `enforce_admins: false`, and required status checks,
+  `image-pins` among them) —
   real and free here since the repo is public, unlike a private repo on
   this account's plan. PR-only discipline is still enforced by whoever's
   committing, not the platform alone: a 0-approval requirement blocks a
