@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.16](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.15...scaffold-typescript-cli-v0.2.16) (2027-01-01)
+
+
+### Bug Fixes
+
+* **ci:** merge Dependabot pull requests with RELEASE_TOKEN ([#153](https://github.com/alrayyes/scaffold-typescript-cli/issues/153)) ([6e34cd0](https://github.com/alrayyes/scaffold-typescript-cli/commit/6e34cd00daf16f3d82c75375428331c2e952ca63))
+
 ## [0.2.15](https://github.com/alrayyes/scaffold-typescript-cli/compare/scaffold-typescript-cli-v0.2.14...scaffold-typescript-cli-v0.2.15) (2026-12-28)
 
 
