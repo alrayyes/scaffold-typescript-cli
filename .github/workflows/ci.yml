@@ -7,8 +7,8 @@ on:
   push:
     branches: [main]
   pull_request:
-  # Fired by dependabot-auto-merge.yml: a merge GitHub makes with GITHUB_TOKEN
-  # doesn't trigger the push event above.
+  # Fired by main-checks.yml: a merge made with GITHUB_TOKEN doesn't trigger
+  # the push event above.
   workflow_dispatch:
 
 permissions:
